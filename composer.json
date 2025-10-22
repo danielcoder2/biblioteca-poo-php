@@ -1,0 +1,13 @@
+{
+    "name": "biblioteca/poo",
+    "description": "Sistema de Gestión de Biblioteca con POO",
+    "type": "project",
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "BibliotecaPOO\\": "src/"
+        }
+    }
+}
